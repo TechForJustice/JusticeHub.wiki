@@ -13,6 +13,8 @@
 
 ## For [[project contributors|Contributor guidelines]]
 
+*[[Setting up a development environment]]
+
 # Meta
 
 * [[Frequently Asked Questions]]
