@@ -13,7 +13,7 @@
 
 ## For [[project contributors|Contributor guidelines]]
 
-*[[Setting up a development environment]]
+* [[Setting up a development environment]]
 
 # Meta
 
