@@ -30,7 +30,7 @@ Welcome to the JusticeHub documentation area of our wiki! These pages are filled
         <td>
             First, check out our [[Contributor guidelines]]. Then:
             <ul>
-                <li>If you are a <strong>programmer</strong>, start at our [Developer documentation(https://github.com/TechForJustice/JusticeHub/wiki/Setting-up-a-development-environment).</li>
+                <li>If you are a <strong>programmer</strong>, start by [[setting up a development environment]].</li>
             </ul>
         </td>
     </tr>
