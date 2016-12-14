@@ -53,9 +53,6 @@ There’s always a lot of work for everyone to do. We especially love collaborat
         <td>
             TK-TODO
         </td>
-        <td>
-            TK-TODO
-        </td>
 
     </tr>
 </tbody>
