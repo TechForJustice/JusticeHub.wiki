@@ -1,7 +1,7 @@
 Welcome to the JusticeHub wiki!
 
 ## What is JusticeHub?
-**JusticeHub **is a social network and technology system aimed to aid in the identification, prevention, mitigation and
+**JusticeHub** is a social network and technology system aimed to aid in the identification, prevention, mitigation and
 solving of justice issues that affect our communities. JusticeHub is dedicated to self-defined participation, open source development, attribution, and benefit.
 
 It takes everyone’s voice to improve our legal system – those in need – advocates – activists - law students – legal aid – coders -  businesses – entrepreneurs – data analysts – shelter workers – government officials – anyone who realizes that it is time to change the system.
