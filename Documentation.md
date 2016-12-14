@@ -25,7 +25,7 @@ Welcome to the JusticeHub documentation area of our wiki! These pages are filled
 <tbody>
     <tr>
         <td>
-            Start at the [User Guide](https://github.com/TechForJustice/JusticeHub/wiki/User-Guide).
+            Start at the [[User Guide]].
         </td>
         <td>
             First, check out our [[Contributor guidelines]]. Then:
