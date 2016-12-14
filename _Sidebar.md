@@ -17,4 +17,5 @@
 
 # Meta
 
+* [Found a bug?](https://github.com/TechForJustice/JusticeHub/wiki/Submitting-a-bug-report)
 * [[Frequently Asked Questions]]
