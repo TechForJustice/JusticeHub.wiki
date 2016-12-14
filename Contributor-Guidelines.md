@@ -6,6 +6,7 @@ There’s always a lot of work for everyone to do. We especially love collaborat
 
 * Have **questions?** See if it's answered in [[the FAQ|Frequently Asked Questions]]!
 * Found **a bug?** Read our helpful [bug submission guidelines](https://github.com/TechForJustice/JusticeHub/wiki/Submitting-a-bug-report) first.
+* [[Submitting a feature request]]
 
 # Hi! What skills can you contribute to the team?
 
