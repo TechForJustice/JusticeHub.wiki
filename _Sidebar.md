@@ -2,7 +2,7 @@
 
 # [About JusticeHub](https://github.com/TechForJustice/JusticeHub/wiki/About-JusticeHub)
 
-* [Why we need a JusticeHub](https://github.com/TechForJustice/JusticeHub/wiki/About-JusticeHub)
+* [Why we need a JusticeHub](https://github.com/TechForJustice/JusticeHub/wiki/Why-we-need-a-JusticeHub)
 * [Community support forum](https://techforjustice-community.herokuapp.com/)
 
 # [[Documentation]]
