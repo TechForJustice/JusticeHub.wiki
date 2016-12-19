@@ -9,6 +9,7 @@ Overview:
 3. [Logging in to your account](#logging-in-to-your-account)
 4. [Completing your account profile](#completing-your-account-profile)
 5. [Joining a forum](#joining-a-forum)
+6. [Joining a project](#joining-a-project)
 
 # What is JusticeHub?
 
@@ -28,6 +29,8 @@ Once you have logged into your account, you will be able personalize your prefer
 
 #Joining a forum
 
-To join like minded people in exciting conversation, you should join a [forum](http://justicehub.tools/forum). 
+To join like minded people in exciting conversation and to form groups, you should join a [forum](http://justicehub.tools/forum). 
 
+#Joining a project
 
+Found a project idea you like? Join the [project[(http://justicehub.tools/node/3). 
