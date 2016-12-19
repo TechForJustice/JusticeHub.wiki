@@ -33,4 +33,4 @@ To join like minded people in exciting conversation and to form groups, you shou
 
 #Joining a project
 
-Found a project idea you like? Join the [project[(http://justicehub.tools/node/3). 
+Found a project idea you like? Join the [project](http://justicehub.tools/node/3). 
