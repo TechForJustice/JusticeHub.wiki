@@ -1,6 +1,6 @@
 Welcome to the JusticeHub wiki!
 
-[JusticeHub](https://github.com/TechForJustice/JusticeHub/wiki/About-JusticeHub) is a social network, technology system, and hub aimed to aid in the identification, prevention, mitigation and solving of justice issues that affect our communities. JusticeHub is dedicated to self-defined participation, open source development, attribution, and benefit.
+[JusticeHub](https://github.com/TechForJustice/JusticeHub/wiki/About-JusticeHub) is a social network and hub aimed to aid in the identification, prevention, mitigation and solving of justice issues that affect our communities. JusticeHub is dedicated to self-defined participation, open source development, attribution, and benefit.
 
 Here are a few good starting points for those who want to contribute to the project or talk with us about it:
 
