@@ -1,1 +1,1 @@
-We based our wiki structure off of [Buoy](https://github.com/betterangels/buoy/wiki), a free and open source technology for connecting users with friends and allies in times of need. It exists to empower you and your communities with a decentralized, customized, alternative crisis response system that does not rely on intervention by the police, other government services, or corporations.
+We based our wiki structure off of [Buoy](https://github.com/betterangels/buoy/wiki), a free and open source technology for connecting users with friends and allies in times of need.
