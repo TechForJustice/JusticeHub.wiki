@@ -8,6 +8,7 @@ Overview:
 2. [Creating a JusticeHub account](#creating-a-justicehub-account)
 3. [Logging in to your account](#logging-in-to-your-account)
 4. [Completing your account profile](#completing-your-account-profile)
+5. [Joining a forum](#joining-a-forum)
 
 # What is JusticeHub?
 
@@ -24,3 +25,9 @@ After your account has been approved, you will need to login with your account t
 # Completing your account profile
 
 Once you have logged into your account, you will be able personalize your preferences to your liking on your profile page. This includes password, profile picture, and timezone.  
+
+#Joining a forum
+
+To join like minded people in exciting conversation, you should join a [forum](http://justicehub.tools/forum). 
+
+
