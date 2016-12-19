@@ -21,6 +21,6 @@ Before you can make use of JusticeHub's features, you need to register an accoun
 
 After your account has been approved, you will need to login with your account to use JusticeHub's features. 
 
-# [[Completing your account profile|User profile]]
+# Completing your account profile
 
 Once you have logged into your account, you will be able personalize your preferences to your liking on your profile page. This includes password, profile picture, and timezone.  
