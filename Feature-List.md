@@ -5,7 +5,7 @@
 
 ## What will I be able to do with JusticeHub in the near future?
 * host collaboration designs
-* use a virtual work-space - you will be able to configure it yourself and use it to research, write, communicate, and whatever else. It is built to be safe, secure and self-tagged. 
+* use your user profile as a virtual work-space - you will be able to configure it yourself and use it to research, write, communicate, and whatever else. It is built to be safe, secure and self-tagged. 
 * data visualization tool integration to showcase problem solving efforts and progress
 * view and contribute to solution builds
 * tag and match to quickly identify needs and opportunities
