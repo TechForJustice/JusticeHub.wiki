@@ -11,6 +11,6 @@
 * tag and match to quickly identify needs and opportunities
 * search functionality 
 * repository of current justice technologies and solutions
-* integrate with other informational and problem solving spaces, such as GitHuh, Trello, and Skype
+* integrate with other informational and problem solving spaces, such as GitHub, Trello, and Skype
 * Donation and payment system
 * HTTPS security encryption
