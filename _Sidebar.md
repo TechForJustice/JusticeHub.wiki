@@ -11,6 +11,8 @@
 
 ## For [community members](https://github.com/TechForJustice/JusticeHub/wiki/Documentation)
 
+* [[Membership and Community Standards]]
+
 ## For [[project contributors|Contributor guidelines]]
 
 * [[Setting up a development environment]]
