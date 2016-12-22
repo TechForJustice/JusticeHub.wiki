@@ -8,6 +8,7 @@
 # [[Documentation]]
 
 * [[Feature list]]
+*[Current Solutions and Apps](https://github.com/TechForJustice/Datasets-API-Tech-Resources/blob/master/Current-Solutions-and-Apps.md)
 
 ## For [community members](https://github.com/TechForJustice/JusticeHub/wiki/Documentation)
 
