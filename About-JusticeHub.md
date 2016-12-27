@@ -1,7 +1,7 @@
 ## What is JusticeHub?
-**JusticeHub** is a social network, technology system, and hub aimed to aid in the identification, prevention, mitigation and solving of justice issues that affect our communities. JusticeHub is dedicated to self-defined participation, open source development, attribution, and benefit.
+**JusticeHub** is a social network and hub aimed to aid in the identification, prevention, mitigation and solving of justice issues that affect our communities. JusticeHub is dedicated to self-defined participation, open source development, attribution, and benefit.
 
-**Let's be honest** - how many times have you heard of or have come up with a great idea to solve a problem and then find out months later that someone has already created (or are currently working on) that exact solution for their community or clients? It can be incredibly fustrating to have our efforts become invalidated or to have wasted time, the result usually being a project is abandoned or loses steam due to siloing that stems from competing for the same grant money or consumer dollars.
+**Let's be honest** - how many times have you heard of or have come up with a great idea to solve a problem and then find out months later that someone has already created (or are currently working on) that exact solution for their community or clients? It can be incredibly frustrating to have our efforts become invalidated or to have wasted time, the result usually being a project is abandoned or loses steam due to siloing that stems from competing for the same grant money or consumer dollars.
 
 OR maybe you see injustice in your community and aren't sure how to help or who else is working on the issues you care about. 
 
