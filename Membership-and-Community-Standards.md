@@ -10,5 +10,5 @@
 - Excludes impersonation of any person or entity or false representation of your affiliation with any person or entity
 - Does not discloses information about another person, entity or organization
 - Does not use or disclose another user’s account information (note: this is also a crime under the ‘computer use’ statutes in many U.S. jurisdictions)
-- Constitutes or contains “affiliate marketing;” “link referral code;” “junk mail;” “spam;” “chain letters;” “pyramid schemes;” unsolicited commercial advertising; or any other form of excessive, repetitive, and/or unsolicited messages to other users
-- Contains malware such as software viruses, worms, or any other computer code, files or programs designed to interrupt, destroy or limit the functionality of any computer software or hardware or telecommunications equipment
+- Does not constitute or contain “affiliate marketing;” “link referral code;” “junk mail;” “spam;” “chain letters;” “pyramid schemes;” unsolicited commercial advertising; or any other form of excessive, repetitive, and/or unsolicited messages to other users
+- Does not contain malware such as software viruses, worms, or any other computer code, files or programs designed to interrupt, destroy or limit the functionality of any computer software or hardware or telecommunications equipment.
