@@ -1,1 +1,0 @@
-We based our wiki structure off of [Buoy](https://github.com/betterangels/buoy/wiki), a free and open source technology for connecting users with friends and allies in times of need.
